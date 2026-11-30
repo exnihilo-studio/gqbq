@@ -1,0 +1,4 @@
+ga_properties:
+- name: poetai
+  environment: dev
+  property_id: '383880885'
