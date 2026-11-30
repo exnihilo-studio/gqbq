@@ -1,0 +1,9 @@
+type: ga_export
+name: GA to BigQuery Export
+short_name: gqbq
+description: This data product is dedicated to exporting Google Analytics data to
+  BigQuery for analysis and reporting.
+github_maintainer_team_slug: exnihilo-team
+github_repo_visibility: public
+team_google_group: data_team@adamdataservices.com
+create_views: false
