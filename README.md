@@ -1,2 +1,1 @@
-# gqbq
-Repository for gqbq data product
+README file for the token rotation branch.
